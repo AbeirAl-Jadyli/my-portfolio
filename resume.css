@@ -1,0 +1,165 @@
+/*Start Page header */
+.head {
+    background-color: rgba(0, 0, 0, 0);
+    height: 80px;
+    display: flex;
+    align-items: center;
+    background-color: antiquewhite;
+}
+.icon{
+    margin-left: 20px;
+    font-size: 25px;
+}
+.logo{
+    margin-left: 50px;
+    font-size: 25px;
+    font-weight: 900;
+}
+.header{
+    display: grid;
+    grid-template-columns: 150px 150px 150px 150px;
+    margin-left: 400px;
+    font-weight:bold;
+}
+.li{
+    list-style: none;
+}
+.href{
+    text-decoration: none;
+    color: inherit;
+}
+ul a{
+    border-bottom: 2px solid transparent;  /*علشان يعمل خط تحت الينك لما امشي علية بالماوس*/
+}
+ul .href:hover{
+    border-bottom-color: black;
+}
+
+/*end Page header */
+
+
+
+
+
+/*start Page contact */
+.contact{
+    height: 1500px;
+    background-color:antiquewhite;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+.logoeducation{
+    margin-left: 300px;
+    padding-top: 50px;
+}
+.contacteducation{
+    height: 300px;
+    width: 700px;
+    background-color: white;
+    margin-left: 300px;
+    margin-top: 50px;
+    padding-top: 50px;
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.contacteducation .univ{
+    font-weight:bold;
+    margin-left: 50px;
+    margin-right: 250px;
+}
+.prg{
+    margin-left: 50px;
+}
+.course{
+    margin-left: 50px;
+}
+.ulsklis1{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:space-around;
+}
+.ulsklis2{
+    display: flex;
+    justify-content:space-around;
+}
+.skil1{
+    margin-left: 80px;
+}
+.skil2{
+    margin-left: 90px;
+}
+.skil3{
+    margin-left: 45px;
+    margin-right: 20px;
+}
+.skil4{
+    margin-left: 80px;
+    margin-right: 40px;
+    margin-top: 15px;
+}
+.skil5{
+    margin-right: 200px;
+    margin-top: 15px;
+}
+
+
+/*end Page contact */
+
+
+
+
+
+
+/*Start Page communication */
+#communication{
+    width: 1200px;
+    height: 100px;
+    background-color:floralwhite;
+    margin-left: 70px;
+    margin-right: 20px;
+    padding-top: 50px;
+    font-size: 20px;
+}
+#communication .call{
+    font-weight:bold;
+    margin-left: 20px;
+}
+#communication .write{
+    margin-left: 125px; 
+    font-weight:bold;
+}
+.follow{
+    margin-left: 238px;
+}
+#communication .tel{
+    margin-left: 2px;
+    margin-left: 20px;
+}
+#communication .mail{
+    margin-left: 50px; 
+}
+#ii1{
+    margin-left: 50px;
+}
+#ii2{
+    margin-left: 50px;
+}
+
+#ii3{
+    margin-left: 50px;
+}
+
+#ii4{
+    margin-left: 50px;
+}
+.by1{
+    margin-left: 250px;
+}
+.by2{
+    margin-left: 70px;
+}
+/*end Page communication */
+
+
+
+

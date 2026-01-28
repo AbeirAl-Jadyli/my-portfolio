@@ -1,0 +1,134 @@
+
+/*Start Page header */
+.head {
+    background-color: rgba(0, 0, 0, 0);
+    height: 80px;
+    display: flex;
+    align-items: center;
+    background-color: antiquewhite;
+}
+.icon{
+    margin-left: 20px;
+    font-size: 25px;
+}
+.logo{
+    margin-left: 50px;
+    font-size: 25px;
+    font-weight: 900;
+}
+.header{
+    display: grid;
+    grid-template-columns: 150px 150px 150px 150px;
+    margin-left: 400px;
+    font-weight:bold;
+}
+.li{
+    list-style: none;
+}
+.href{
+    text-decoration: none;
+    color: inherit;
+}
+ul a{
+    border-bottom: 2px solid transparent;  /*علشان يعمل خط تحت الينك لما امشي علية بالماوس*/
+}
+ul .href:hover{
+    border-bottom-color: black;
+}
+
+/*end Page header */
+
+
+
+/*Start Page contact */
+#contact{
+    height: 700px;
+    background-image:url(image/pl.jpg);
+    background-repeat: no-repeat;
+    background-size: 1350px;
+    padding-top: 10px;
+    padding-bottom: 50px;
+}
+.form{
+    margin-top: 50px;
+    width: 500px;
+    height: 650px;
+    background-color: #faebd7;
+    opacity: 0.5;
+    margin-left: 400px;
+    border-radius: 100px;
+}
+label , input , button{
+    margin-left: 170px;
+    display: flex;
+    align-items: center;
+    font-size: 17px;
+    font-weight: bold;
+    font-style:oblique;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.label1{
+    padding-top: 50px;
+}
+input{
+    border-radius: 10px;
+    border: 5px solid black;
+}
+button{
+    margin-left: 240px;
+}
+/*end Page contact */
+
+
+
+
+/* بداية الجزء السفلي */
+#communication{
+    width: 1200px;
+    height: 100px;
+    background-color:floralwhite;
+    margin-left: 70px;
+    margin-right: 20px;
+    padding-top: 50px;
+    font-size: 20px;
+}
+#communication .call{
+    font-weight:bold;
+    margin-left: 20px;
+}
+#communication .write{
+    margin-left: 125px; 
+    font-weight:bold;
+}
+.follow{
+    margin-left: 238px;
+}
+#communication .tel{
+    margin-left: 2px;
+    margin-left: 20px;
+}
+#communication .mail{
+    margin-left: 50px; 
+}
+#ii1{
+    margin-left: 50px;
+}
+#ii2{
+    margin-left: 50px;
+}
+
+#ii3{
+    margin-left: 50px;
+}
+
+#ii4{
+    margin-left: 50px;
+}
+.by1{
+    margin-left: 250px;
+}
+.by2{
+    margin-left: 70px;
+}
+/* نهاية الجزء السفلي */
+
